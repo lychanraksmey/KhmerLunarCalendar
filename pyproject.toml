@@ -23,6 +23,9 @@ dependencies = []
 [project.urls]
 repository = "https://github.com/danhhong/khmer_lunar_date"
 
+[project.scripts]
+khmerdate-gui = "khmerdate.gui:main"
+
 [tool.setuptools]
 include-package-data = true
 
